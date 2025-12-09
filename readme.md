@@ -1,4 +1,4 @@
-\# Resource Overcommitment with Granular and Pattern Based ML Predictions
+# Resource Overcommitment with Granular and Pattern Based ML Predictions
 
 
 
@@ -20,23 +20,23 @@ The code processes cluster traces, trains time series models, and runs inference
 
 
 
-\## Repository layout
+## Repository layout
 
 
 
-\- `requirements.txt`  
+- `requirements.txt`  
 
 &nbsp; Python packages needed for data processing, model training, and inference.
 
 
 
-\- `Final\_data\_Processing.py`  
+- `Final\_data\_Processing.py`  
 
 &nbsp; Loads raw trace data, filters machines and tasks, builds time series windows, clusters usage patterns, and prepares training, validation, and test sets.
 
 
 
-\- `Final\_data\_Training.py`  
+- `Final\_data\_Training.py`  
 
 &nbsp; Trains the prediction models on the processed data.  
 
@@ -44,7 +44,7 @@ The code processes cluster traces, trains time series models, and runs inference
 
 
 
-\- `Final\_data\_Inference.py`  
+- `Final\_data\_Inference.py`  
 
 &nbsp; Loads trained models and runs inference on test data to predict future CPU and memory usage and their peaks, and to compute savings and violation metrics.
 
@@ -58,7 +58,7 @@ Names and roles of the three scripts match the description in the paper and foll
 
 
 
-\## Installation
+## Installation
 
 
 
